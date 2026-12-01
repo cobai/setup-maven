@@ -35,7 +35,7 @@ async function downloadMaven(version: string): Promise<string> {
   const toolDirectoryName = `apache-maven-${version}`
   let downloadUrl;
   if (version === '3.6.3') {
-    downloadUrl = 'https://d7wawvd1dp3nh.cloudfront.net/img/static/dev/maven-zips/apache-maven-3.6.3-bin.tar.gz';
+    downloadUrl = 'https://d7wawvd1dp3nh.cloudfront.net/static/dev/maven-zips/apache-maven-3.6.3-bin.tar.gz';
   } else {
     downloadUrl = `https://archive.apache.org/dist/maven/maven-3/${version}/binaries/${toolDirectoryName}-bin.tar.gz`;
   }
